@@ -1,0 +1,6 @@
+{
+  "name": "Prompts profesionales para re-estilado de paisajes",
+  "description": "Estudio gráfico interactivo para crear prompts de variaciones estacionales, climáticas y de iluminación para generadores de imágenes con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
